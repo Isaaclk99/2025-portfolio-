@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac LK - Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2 data-text="Isaac LK">Isaac LK</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="text-reveal">
+                    <h1 class="reveal-text">Hi, I'm <span class="highlight">Isaac LK</span></h1>
+                </div>
+                <div class="text-reveal">
+                    <h2 class="reveal-text">Full Stack Developer</h2>
+                </div>
+                <div class="text-reveal">
+                    <p class="reveal-text">I create amazing web experiences that drive results</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary pulse">View My Work</a>
+                    <a href="#contact" class="btn secondary">Get In Touch</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/Isaaclk99" target="_blank" class="social-link float">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/isaac-lk-13368538b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-link float">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <div class="profile-placeholder glow">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="floating-element element-1"><i class="fab fa-js"></i></div>
+                        <div class="floating-element element-2"><i class="fab fa-react"></i></div>
+                        <div class="floating-element element-3"><i class="fab fa-node"></i></div>
+                        <div class="floating-element element-4"><i class="fab fa-python"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title slide-in">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="fade-in">I'm a passionate full-stack developer with 3+ years of experience creating web applications. I love turning complex problems into simple, beautiful designs.</p>
+                    <p class="fade-in">When I'm not coding, you can find me hiking, reading tech blogs, or contributing to open-source projects.</p>
+                    <div class="about-stats">
+                        <div class="stat scale-in">
+                            <div class="stat-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat scale-in">
+                            <div class="stat-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat scale-in">
+                            <div class="stat-icon">
+                                <i class="fas fa-smile"></i>
+                            </div>
+                            <h3>30+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title slide-in">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category slide-up">
+                    <div class="category-header">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-item bounce">HTML/CSS</span>
+                        <span class="skill-item bounce">JavaScript</span>
+                        <span class="skill-item bounce">React</span>
+                        <span class="skill-item bounce">Vue.js</span>
+                        <span class="skill-item bounce">TypeScript</span>
+                        <span class="skill-item bounce">Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category slide-up">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-item bounce">Node.js</span>
+                        <span class="skill-item bounce">Python</span>
+                        <span class="skill-item bounce">MongoDB</span>
+                        <span class="skill-item bounce">MySQL</span>
+                        <span class="skill-item bounce">Express.js</span>
+                        <span class="skill-item bounce">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="skill-category slide-up">
+                    <div class="category-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-item bounce">Git</span>
+                        <span class="skill-item bounce">Docker</span>
+                        <span class="skill-item bounce">AWS</span>
+                        <span class="skill-item bounce">Figma</span>
+                        <span class="skill-item bounce">VS Code</span>
+                        <span class="skill-item bounce">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title slide-in">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card flip-in">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Live Demo</h4>
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-stack e-commerce solution with React and Node.js</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Isaaclk99" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card flip-in">
+                    <div class="project-image">
+                        <i class="fas fa-tasks"></i>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Live Demo</h4>
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative task management application</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Isaaclk99" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card flip-in">
+                    <div class="project-image">
+                        <i class="fas fa-cloud-sun"></i>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Live Demo</h4>
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather Dashboard</h3>
+                        <p>Real-time weather application with beautiful UI</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>API</span>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Isaaclk99" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title slide-in">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="slide-in">Let's work together!</h3>
+                    <p class="fade-in">I'm always interested in new opportunities and challenges.</p>
+                    <div class="contact-details">
+                        <div class="contact-item slide-in">
+                            <i class="fas fa-envelope"></i>
+                            <span>isaaclk99@gmail.com</span>
+                        </div>
+                        <div class="contact-item slide-in">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item slide-in">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, NY</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Isaaclk99" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/isaac-lk-13368538b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <form class="contact-form slide-up" action="https://formsubmit.co/isaaclk99@gmail.com" method="POST">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New Message from Portfolio!">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    
+                    <div class="form-group">
+                        <div class="input-container">
+                            <input type="text" name="name" placeholder="Your Name" required class="form-input">
+                            <i class="fas fa-user input-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="input-container">
+                            <input type="email" name="email" placeholder="Your Email" required class="form-input">
+                            <i class="fas fa-envelope input-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="input-container">
+                            <textarea name="message" placeholder="Your Message" rows="5" required class="form-input"></textarea>
+                            <i class="fas fa-comment input-icon textarea-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn primary submit-btn">
+                        <span class="btn-text">Send Message</span>
+                        <div class="btn-loader">
+                            <div class="loader-dots">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                            </div>
+                        </div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear">2024</span> Isaac LK. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/Isaaclk99" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/isaac-lk-13368538b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
